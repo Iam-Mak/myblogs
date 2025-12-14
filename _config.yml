@@ -23,7 +23,7 @@ description: >- # used by seo meta and the atom feed
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: "https://github.com/Iam-Mak"
+url: "https://iam-mak.github.io"
 
 github:
   username: iam-mak. # change to your GitHub username
@@ -88,7 +88,7 @@ theme_mode: # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: /assets/images/iam_mak.png
+avatar: "/assets/images/iam_mak.png"
 
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
@@ -141,7 +141,7 @@ pwa:
 paginate: 10
 
 # The base URL of your site
-baseurl: ""
+baseurl: "/myblogs"
 
 # ------------ The following options are not recommended to be modified ------------------
 
